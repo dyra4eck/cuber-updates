@@ -1,1 +1,1 @@
-{"package":"com.dyra4eck.cuber","code":62065091,"bytes":28560696,"sha256":"a9eac0d8a8164eded9bd7b37bf81857963902030ca8e631fcb790cfd6b59e7dd"}
+{"package": "com.dyra4eck.cuber", "code": 62088476, "bytes": 28564941, "sha256": "1f1b4009eda699e089a138af32c81c532400cb9a48b0107c0725ee48e9e2c580", "notes": "Новые блики и тени. Проверка стабильности T05 и сравнение времени кадра в T03."}
